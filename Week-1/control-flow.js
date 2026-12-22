@@ -54,3 +54,5 @@ switch (day) {
   default:
     console.log("Not a good day");
 }
+
+// Test
